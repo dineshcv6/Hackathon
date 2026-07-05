@@ -1,0 +1,38 @@
+{
+  "avd_name": "pixel_small",
+  "device": "pixel_5",
+  "ram_mb": 2048,
+  "serial": "emulator-5554",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 1,
+  "failed_steps": 1,
+  "total_steps": 2,
+  "execution": [
+    {
+      "step": 1,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 2
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "type_url",
+      "input": {
+        "action": "type_url",
+        "url": "https://www.w3schools.com"
+      },
+      "status": "FAIL",
+      "detail": "Ex Message: An element could not be located on the page using the given search parameters.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\nNoSuchElementError: An element could not be located on th",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/screenshots/step_2.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/generated.robot",
+  "total_time_sec": 73.1
+}

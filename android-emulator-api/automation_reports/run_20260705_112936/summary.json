@@ -1,0 +1,94 @@
+{
+  "run_id": "run_20260705_112936",
+  "overall": "FAIL",
+  "task": "launch settings app and navigate to Network and internet",
+  "launch_app": null,
+  "agent_plan": {
+    "chosen_emulator": "low",
+    "reasoning": "sufficient RAM for basic tasks and settings navigation",
+    "actions": [
+      {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "ai_tap",
+        "target": "Network and internet"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "verify_text_present",
+        "text": "Network & internet",
+        "description": "on Network and internet settings page"
+      }
+    ]
+  },
+  "agent_reasoning": "sufficient RAM for basic tasks and settings navigation",
+  "total_devices": 3,
+  "passed_devices": 0,
+  "failed_devices": 3,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936",
+  "devices": [
+    {
+      "avd_name": "medium",
+      "device": "pixel_5",
+      "ram_mb": 1024,
+      "port": null,
+      "serial": "emulator-5554",
+      "overall": "FAIL",
+      "passed_steps": 4,
+      "total_steps": 5,
+      "total_time_sec": 53.2,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium/generated.robot",
+      "robot_report": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium/robot_report/report.html",
+      "robot_log": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium/robot_report/log.html",
+      "robot_status": "FAIL",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/medium/screenshots"
+    },
+    {
+      "avd_name": "high",
+      "device": "pixel_6",
+      "ram_mb": 2048,
+      "port": null,
+      "serial": "emulator-5556",
+      "overall": "FAIL",
+      "passed_steps": 4,
+      "total_steps": 5,
+      "total_time_sec": 54.7,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high/generated.robot",
+      "robot_report": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high/robot_report/report.html",
+      "robot_log": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high/robot_report/log.html",
+      "robot_status": "FAIL",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/high/screenshots"
+    },
+    {
+      "avd_name": "low",
+      "device": "pixel_6_pro",
+      "ram_mb": 2048,
+      "port": null,
+      "serial": "emulator-5558",
+      "overall": "FAIL",
+      "passed_steps": 4,
+      "total_steps": 5,
+      "total_time_sec": 54.8,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/generated.robot",
+      "robot_report": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/report.html",
+      "robot_log": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/log.html",
+      "robot_status": "FAIL",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "run_20260704_125244",
+  "overall": "FAIL",
+  "task": "launch settings app and navigate to Network and internet and verify Wi-Fi text is on page",
+  "launch_app": null,
+  "agent_plan": {
+    "chosen_emulator": "pixel_large",
+    "reasoning": "most RAM for better performance in navigating settings",
+    "actions": [
+      {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "tap_text",
+        "text": "Network and internet"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      },
+      {
+        "action": "verify_text_present",
+        "text": "Wi-Fi",
+        "description": "to confirm Wi-Fi section is present in Network and internet settings"
+      }
+    ]
+  },
+  "agent_reasoning": "most RAM for better performance in navigating settings",
+  "total_devices": 3,
+  "passed_devices": 0,
+  "failed_devices": 3,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244",
+  "devices": [
+    {
+      "avd_name": "pixel_medium",
+      "device": "pixel_7",
+      "ram_mb": 4096,
+      "serial": "emulator-5556",
+      "overall": "FAIL",
+      "passed_steps": 2,
+      "total_steps": 3,
+      "total_time_sec": 47.9,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_medium",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_medium/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_medium/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_medium/screenshots"
+    },
+    {
+      "avd_name": "pixel_large",
+      "device": "pixel_7_pro",
+      "ram_mb": 6144,
+      "serial": "emulator-5558",
+      "overall": "FAIL",
+      "passed_steps": 2,
+      "total_steps": 3,
+      "total_time_sec": 53.3,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_large",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_large/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_large/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_large/screenshots"
+    },
+    {
+      "avd_name": "pixel_small",
+      "device": "pixel_5",
+      "ram_mb": 2048,
+      "serial": "emulator-5554",
+      "overall": "FAIL",
+      "passed_steps": 2,
+      "total_steps": 3,
+      "total_time_sec": 56.1,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/screenshots"
+    }
+  ]
+}

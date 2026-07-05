@@ -1,0 +1,79 @@
+{
+  "avd_name": "low",
+  "device": "pixel_6_pro",
+  "ram_mb": 2048,
+  "serial": "emulator-5558",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 4,
+  "failed_steps": 1,
+  "total_steps": 5,
+  "execution": [
+    {
+      "step": 1,
+      "action": "launch_app",
+      "input": {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      "status": "PASS",
+      "detail": "launched com.android.settings",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 2
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots/step_2.png"
+    },
+    {
+      "step": 3,
+      "action": "ai_tap",
+      "input": {
+        "action": "ai_tap",
+        "target": "Network and internet"
+      },
+      "status": "PASS",
+      "detail": "AI tapped [Network & internet] target=[Network and internet] confidence=high",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots/step_3.png"
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 2
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots/step_4.png"
+    },
+    {
+      "step": 5,
+      "action": "verify_text_present",
+      "input": {
+        "action": "verify_text_present",
+        "text": "Network & internet",
+        "description": "on Network and internet settings page"
+      },
+      "status": "FAIL",
+      "detail": "Network & internet NOT found",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/screenshots/step_5.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/generated.robot",
+  "robot_report": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/report.html",
+  "robot_log": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/log.html",
+  "robot_output_xml": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/output.xml",
+  "robot_execution_rc": 1,
+  "robot_stdout_tail": " test                           | FAIL |\n1 test, 0 passed, 1 failed\n==============================================================================\nOutput:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/output.xml\nLog:     /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/log.html\nReport:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_112936/low/robot_report/report.html\n",
+  "robot_stderr_tail": "",
+  "robot_status": "FAIL",
+  "total_time_sec": 54.8
+}

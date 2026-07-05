@@ -1,0 +1,54 @@
+{
+  "run_id": "run_20260704_133449",
+  "overall": "FAIL",
+  "task": "launch settings app and navigate to Network and internet and verify Wi-Fi text is on page",
+  "launch_app": null,
+  "agent_plan": {
+    "chosen_emulator": "pixel_large",
+    "reasoning": "most RAM",
+    "actions": [
+      {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "ai_tap",
+        "target": "Network and internet"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "verify_text_present",
+        "text": "Wi-Fi",
+        "description": "on Network and internet page"
+      }
+    ]
+  },
+  "agent_reasoning": "most RAM",
+  "total_devices": 1,
+  "passed_devices": 0,
+  "failed_devices": 1,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_133449",
+  "devices": [
+    {
+      "avd_name": "pixel_large",
+      "device": "pixel_7_pro",
+      "ram_mb": 6144,
+      "serial": "emulator-5554",
+      "overall": "FAIL",
+      "passed_steps": 2,
+      "total_steps": 3,
+      "total_time_sec": 28.0,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_133449/pixel_large",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_133449/pixel_large/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_133449/pixel_large/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_133449/pixel_large/screenshots"
+    }
+  ]
+}

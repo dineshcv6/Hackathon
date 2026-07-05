@@ -1,0 +1,97 @@
+{
+  "run_id": "run_20260704_002037",
+  "overall": "FAIL",
+  "task": "open youtube.com in chrome browser wait 5 seconds then tap the search icon and type daily news and press enter and verify that daily news text appears on page",
+  "launch_app": "chrome",
+  "agent_plan": {
+    "chosen_emulator": "pixel_large",
+    "reasoning": "most RAM for better performance with browser tasks",
+    "actions": [
+      {
+        "action": "type_url",
+        "url": "https://www.youtube.com"
+      },
+      {
+        "action": "wait",
+        "seconds": 5
+      },
+      {
+        "action": "tap_text",
+        "text": "Search"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "type_text",
+        "text": "daily news"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "press_enter"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      },
+      {
+        "action": "verify_text_present",
+        "text": "daily news",
+        "description": "on search results page"
+      }
+    ]
+  },
+  "agent_reasoning": "most RAM for better performance with browser tasks",
+  "total_devices": 3,
+  "passed_devices": 0,
+  "failed_devices": 3,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037",
+  "devices": [
+    {
+      "avd_name": "pixel_medium",
+      "device": "pixel_7",
+      "ram_mb": 4096,
+      "serial": "emulator-5556",
+      "overall": "FAIL",
+      "passed_steps": 8,
+      "total_steps": 9,
+      "total_time_sec": 62.0,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_medium",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_medium/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_medium/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_medium/screenshots"
+    },
+    {
+      "avd_name": "pixel_large",
+      "device": "pixel_7_pro",
+      "ram_mb": 6144,
+      "serial": "emulator-5558",
+      "overall": "FAIL",
+      "passed_steps": 0,
+      "total_steps": 1,
+      "total_time_sec": 66.5,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_large",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_large/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_large/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_large/screenshots"
+    },
+    {
+      "avd_name": "pixel_small",
+      "device": "pixel_5",
+      "ram_mb": 2048,
+      "serial": "emulator-5554",
+      "overall": "FAIL",
+      "passed_steps": 0,
+      "total_steps": 1,
+      "total_time_sec": 72.9,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_small",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_small/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_small/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002037/pixel_small/screenshots"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "avd_name": "pixel_small",
+  "device": "pixel_5",
+  "ram_mb": 2048,
+  "serial": "emulator-5554",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 2,
+  "failed_steps": 1,
+  "total_steps": 3,
+  "execution": [
+    {
+      "step": 1,
+      "action": "launch_app",
+      "input": {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      "status": "PASS",
+      "detail": "launched com.android.settings",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 2
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/screenshots/step_2.png"
+    },
+    {
+      "step": 3,
+      "action": "tap_text",
+      "input": {
+        "action": "tap_text",
+        "text": "Network and internet"
+      },
+      "status": "FAIL",
+      "detail": "Ex Message: \nStacktrace:\nNoSuchElementError: An element could not be located on the page using the given search parameters.\n    at AndroidUiautomator2Driver.findElOrEls (/home/user/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)\n    at runM",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/screenshots/step_3.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_125244/pixel_small/generated.robot",
+  "total_time_sec": 56.1
+}

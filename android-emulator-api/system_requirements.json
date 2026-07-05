@@ -1,0 +1,30 @@
+{
+  "system_packages": {
+    "openjdk-17-jdk": {"check_cmd": "java -version", "check_stderr": true},
+    "nodejs": {"check_cmd": "node --version"},
+    "npm": {"check_cmd": "npm --version"},
+    "unzip": {"check_cmd": "unzip -v"},
+    "wget": {"check_cmd": "wget --version"},
+    "curl": {"check_cmd": "curl --version"},
+    "jq": {"check_cmd": "jq --version"},
+    "qemu-kvm": {"check_cmd": "which qemu-system-x86_64"}
+  },
+  "npm_packages_global": {
+    "appium": {
+      "check_cmd": "appium --version",
+      "install_cmd": "npm install -g appium"
+    }
+  },
+  "appium_drivers": {
+    "uiautomator2": {
+      "check_cmd": "appium driver list --installed 2>&1 | grep -q uiautomator2",
+      "install_cmd": "appium driver install uiautomator2"
+    }
+  },
+  "android_sdk_packages": [
+    "platform-tools",
+    "emulator",
+    "platforms;android-33",
+    "system-images;android-33;google_apis;x86_64"
+  ]
+}

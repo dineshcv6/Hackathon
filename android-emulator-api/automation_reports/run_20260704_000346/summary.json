@@ -1,0 +1,86 @@
+{
+  "run_id": "run_20260704_000346",
+  "overall": "FAIL",
+  "task": "go to w3schools website and click on Java link and verify Java is on page",
+  "launch_app": "chrome",
+  "agent_plan": {
+    "chosen_emulator": "pixel_large",
+    "reasoning": "most RAM for better performance during browsing",
+    "actions": [
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "type_url",
+        "url": "https://www.w3schools.com"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      },
+      {
+        "action": "tap_text",
+        "text": "Java"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      },
+      {
+        "action": "verify_text_present",
+        "text": "Java Tutorial",
+        "description": "on Java page"
+      }
+    ]
+  },
+  "agent_reasoning": "most RAM for better performance during browsing",
+  "total_devices": 3,
+  "passed_devices": 0,
+  "failed_devices": 3,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346",
+  "devices": [
+    {
+      "avd_name": "pixel_large",
+      "device": "pixel_7_pro",
+      "ram_mb": 6144,
+      "serial": "emulator-5558",
+      "overall": "FAIL",
+      "passed_steps": 1,
+      "total_steps": 2,
+      "total_time_sec": 69.6,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_large",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_large/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_large/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_large/screenshots"
+    },
+    {
+      "avd_name": "pixel_medium",
+      "device": "pixel_7",
+      "ram_mb": 4096,
+      "serial": "emulator-5556",
+      "overall": "FAIL",
+      "passed_steps": 5,
+      "total_steps": 6,
+      "total_time_sec": 72.1,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_medium",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_medium/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_medium/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_medium/screenshots"
+    },
+    {
+      "avd_name": "pixel_small",
+      "device": "pixel_5",
+      "ram_mb": 2048,
+      "serial": "emulator-5554",
+      "overall": "FAIL",
+      "passed_steps": 1,
+      "total_steps": 2,
+      "total_time_sec": 73.1,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_000346/pixel_small/screenshots"
+    }
+  ]
+}

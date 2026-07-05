@@ -1,0 +1,79 @@
+{
+  "run_id": "run_20260704_002828",
+  "overall": "FAIL",
+  "task": "wait 5 seconds for youtube app to load then tap the search icon and type live news and press enter and verify search results are shown",
+  "launch_app": "youtube",
+  "agent_plan": {
+    "chosen_emulator": "pixel_large",
+    "reasoning": "most RAM for better performance with the YouTube app",
+    "actions": [
+      {
+        "action": "wait",
+        "seconds": 5
+      },
+      {
+        "action": "tap_text",
+        "text": "Search"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "type_text",
+        "text": "live news"
+      },
+      {
+        "action": "wait",
+        "seconds": 2
+      },
+      {
+        "action": "press_enter"
+      },
+      {
+        "action": "wait",
+        "seconds": 3
+      },
+      {
+        "action": "verify_text_present",
+        "text": "Search results",
+        "description": "to confirm search results are shown"
+      }
+    ]
+  },
+  "agent_reasoning": "most RAM for better performance with the YouTube app",
+  "total_devices": 2,
+  "passed_devices": 0,
+  "failed_devices": 2,
+  "run_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828",
+  "devices": [
+    {
+      "avd_name": "pixel_large",
+      "device": "pixel_7_pro",
+      "ram_mb": 6144,
+      "serial": "emulator-5558",
+      "overall": "FAIL",
+      "passed_steps": 1,
+      "total_steps": 2,
+      "total_time_sec": 48.0,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_large",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_large/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_large/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_large/screenshots"
+    },
+    {
+      "avd_name": "pixel_medium",
+      "device": "pixel_7",
+      "ram_mb": 4096,
+      "serial": "emulator-5556",
+      "overall": "FAIL",
+      "passed_steps": 1,
+      "total_steps": 2,
+      "total_time_sec": 48.4,
+      "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium",
+      "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/generated.robot",
+      "report_json": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/report.json",
+      "screenshots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/screenshots"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "avd_name": "pixel_medium",
+  "device": "pixel_7",
+  "ram_mb": 4096,
+  "serial": "emulator-5556",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 5,
+  "failed_steps": 1,
+  "total_steps": 6,
+  "execution": [
+    {
+      "step": 1,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 2
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "type_url",
+      "input": {
+        "action": "type_url",
+        "url": "https://www.w3schools.com"
+      },
+      "status": "PASS",
+      "detail": "nav to https://www.w3schools.com",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_2.png"
+    },
+    {
+      "step": 3,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 3
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_3.png"
+    },
+    {
+      "step": 4,
+      "action": "tap_text",
+      "input": {
+        "action": "tap_text",
+        "text": "Java"
+      },
+      "status": "PASS",
+      "detail": "tapped Java",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_4.png"
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 3
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_5.png"
+    },
+    {
+      "step": 6,
+      "action": "verify_text_present",
+      "input": {
+        "action": "verify_text_present",
+        "text": "Java Tutorial",
+        "description": "on Java page"
+      },
+      "status": "FAIL",
+      "detail": "Java Tutorial NOT found",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/screenshots/step_6.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_001037/pixel_medium/generated.robot",
+  "total_time_sec": 63.8
+}

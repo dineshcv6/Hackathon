@@ -1,0 +1,23 @@
+{
+  "avd_name": "low",
+  "device": "pixel_6_pro",
+  "ram_mb": 3072,
+  "serial": "emulator-5558",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/screenshots",
+  "overall": "FAIL",
+  "error": "Message: An unknown server-side error occurred while processing the command. Original error: The instrumentation process cannot be initialized within 30000ms timeout. Make sure the application under test does not crash and investigate the logcat output. You could also try to increase the value of 'u",
+  "execution": [],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/generated.robot",
+  "robot_report": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/report.html",
+  "robot_log": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/log.html",
+  "robot_output_xml": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/output.xml",
+  "robot_rc": 1,
+  "robot_stdout": "======================================\nAutomated Test - launch settings app and navigate to Network and i... | FAIL |\nPage should have contained text 'Network & internet' but did not\n------------------------------------------------------------------------------\nAI_Automation_low :: Auto-generated Android UI test                   | FAIL |\n1 test, 0 passed, 1 failed\n==============================================================================\nOutput:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/output.xml\nLog:     /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/log.html\nReport:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/report.html\n",
+  "robot_stderr": "",
+  "robot_status": "FAIL",
+  "robot_execution_rc": 1,
+  "robot_stdout_tail": " test                           | FAIL |\n1 test, 0 passed, 1 failed\n==============================================================================\nOutput:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/output.xml\nLog:     /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/log.html\nReport:  /home/user/Downloads/android-emulator-api/automation_reports/run_20260705_151417/low/robot_report/report.html\n",
+  "robot_stderr_tail": "",
+  "total_time_sec": 93.3
+}

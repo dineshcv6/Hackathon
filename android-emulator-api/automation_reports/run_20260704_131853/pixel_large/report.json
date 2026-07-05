@@ -1,0 +1,49 @@
+{
+  "avd_name": "pixel_large",
+  "device": "pixel_7_pro",
+  "ram_mb": 6144,
+  "serial": "emulator-5558",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 2,
+  "failed_steps": 1,
+  "total_steps": 3,
+  "execution": [
+    {
+      "step": 1,
+      "action": "launch_app",
+      "input": {
+        "action": "launch_app",
+        "app_name": "settings"
+      },
+      "status": "PASS",
+      "detail": "launched com.android.settings",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 3
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large/screenshots/step_2.png"
+    },
+    {
+      "step": 3,
+      "action": "ai_tap",
+      "input": {
+        "action": "ai_tap",
+        "target": "Network and internet"
+      },
+      "status": "FAIL",
+      "detail": "AI could not find 'Network and internet'. Reason: No element with matching text or content-description found.",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large/screenshots/step_3.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_131853/pixel_large/generated.robot",
+  "total_time_sec": 33.1
+}

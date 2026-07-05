@@ -1,0 +1,38 @@
+{
+  "avd_name": "pixel_medium",
+  "device": "pixel_7",
+  "ram_mb": 4096,
+  "serial": "emulator-5556",
+  "device_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium",
+  "shots_dir": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/screenshots",
+  "overall": "FAIL",
+  "passed_steps": 1,
+  "failed_steps": 1,
+  "total_steps": 2,
+  "execution": [
+    {
+      "step": 1,
+      "action": "wait",
+      "input": {
+        "action": "wait",
+        "seconds": 5
+      },
+      "status": "PASS",
+      "detail": "waited",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/screenshots/step_1.png"
+    },
+    {
+      "step": 2,
+      "action": "tap_text",
+      "input": {
+        "action": "tap_text",
+        "text": "Search"
+      },
+      "status": "FAIL",
+      "detail": "Ex Message: \nStacktrace:\nNoSuchElementError: An element could not be located on the page using the given search parameters.\n    at AndroidUiautomator2Driver.findElOrEls (/home/user/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)\n    at runM",
+      "screenshot": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/screenshots/step_2.png"
+    }
+  ],
+  "robot_script": "/home/user/Downloads/android-emulator-api/automation_reports/run_20260704_002828/pixel_medium/generated.robot",
+  "total_time_sec": 48.4
+}
